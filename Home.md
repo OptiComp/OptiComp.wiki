@@ -11,7 +11,7 @@ OptiComp provides a comprehensive framework for:
 
 ## Getting Started
 
-To get started with OptiComp, see [Getting started](Common%20wrappers.md).
+To get started with OptiComp, see [Getting started](https://github.com/OptiComp/OptiComp/wiki/Getting-started).
 
 
 ### See other docs
