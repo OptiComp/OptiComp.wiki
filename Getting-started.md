@@ -20,8 +20,8 @@ pip install opticomp
 ## Next Steps
 Explore more detailed examples and advanced usage:
 
-- [Directly Using a Wrapper](Common%20wrappers.md)
-- [Fetching a Common Wrapper](Common%20wrappers.md)
-- [Using Custom Objectives](Common%20wrappers.md)
+- [Using common wrappers](https://github.com/OptiComp/OptiComp/wiki/Common-wrappers)
+- [Using custom wrappers](https://github.com/OptiComp/OptiComp/wiki/Custom-wrappers)
+- [Directly using a wrapper](https://github.com/OptiComp/OptiComp/wiki/Directly-use-wrappers)
 
 These documents will give a more detailed explanation and help you get the best out of OptiComp.
