@@ -7,8 +7,8 @@
  * [Wrappers](https://github.com/OptiComp/OptiComp/wiki/Wrappers)
    * [Common wrappers](https://github.com/OptiComp/OptiComp/wiki/Common-wrappers)
    * [Custom wrappers](https://github.com/OptiComp/OptiComp/wiki/Custom-wrappers)
-   * [Directly use wrappers](https://github.com/OptiComp/OptiComp/wiki/Directly-use-wrappers)
    * [WrapperInterface](https://github.com/OptiComp/OptiComp/wiki/WrapperInterface)
+   * [Directly use wrappers](https://github.com/OptiComp/OptiComp/wiki/Directly-use-wrappers)
  * [Contributing](https://github.com/OptiComp/OptiComp/wiki/Contributing)
    * [Contributing wrappers](https://github.com/OptiComp/OptiComp/wiki/Contributing-wrappers)
 
