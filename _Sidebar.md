@@ -9,7 +9,7 @@
  * [Wrappers](https://github.com/OptiComp/OptiComp/wiki/Wrappers)
    * [Common wrappers](https://github.com/OptiComp/OptiComp/wiki/Common-wrappers)
    * [Custom wrappers](https://github.com/OptiComp/OptiComp/wiki/Custom-wrappers)
-   * [empty](empty)
+   * [Directly use wrappers](https://github.com/OptiComp/OptiComp/wiki/Directly-use-wrappers)
    * [empty](empty)
 
 
