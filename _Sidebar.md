@@ -1,1 +1,1 @@
- * [Home](test)
+ * [Home](https://github.com/OptiComp/OptiComp/wiki)
