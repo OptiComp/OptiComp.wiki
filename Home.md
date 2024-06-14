@@ -1,4 +1,3 @@
-# OptiComp
 
 Welcome to OptiComp, your tool for comparing optimizers!
 
