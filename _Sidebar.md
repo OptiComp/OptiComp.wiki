@@ -8,7 +8,7 @@
  * [BenchmarkSuite](https://github.com/OptiComp/OptiComp/wiki/BenchmarkSuite)
  * [Wrappers](https://github.com/OptiComp/OptiComp/wiki/Wrappers)
    * [Common wrappers](https://github.com/OptiComp/OptiComp/wiki/Common-wrappers)
-   * [empty](empty)
+   * [Custom wrappers](https://github.com/OptiComp/OptiComp/wiki/Custom-wrappers)
    * [empty](empty)
    * [empty](empty)
 
