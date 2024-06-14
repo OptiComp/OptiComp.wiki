@@ -3,14 +3,14 @@
    * [Example benchmark common](https://github.com/OptiComp/OptiComp/wiki/Example-benchmark-common)
    * [Example custom objective](https://github.com/OptiComp/OptiComp/wiki/Example-benchmark-custom-objective)
    * [Example custom wrapper](https://github.com/OptiComp/OptiComp/wiki/Example-custom-wrapper)
- * [Contributing](https://github.com/OptiComp/OptiComp/wiki/Contributing)
-   * [Contributing wrappers](https://github.com/OptiComp/OptiComp/wiki/Contributing-wrappers)
  * [BenchmarkSuite](https://github.com/OptiComp/OptiComp/wiki/BenchmarkSuite)
  * [Wrappers](https://github.com/OptiComp/OptiComp/wiki/Wrappers)
    * [Common wrappers](https://github.com/OptiComp/OptiComp/wiki/Common-wrappers)
    * [Custom wrappers](https://github.com/OptiComp/OptiComp/wiki/Custom-wrappers)
    * [Directly use wrappers](https://github.com/OptiComp/OptiComp/wiki/Directly-use-wrappers)
    * [WrapperInterface](https://github.com/OptiComp/OptiComp/wiki/WrapperInterface)
+ * [Contributing](https://github.com/OptiComp/OptiComp/wiki/Contributing)
+   * [Contributing wrappers](https://github.com/OptiComp/OptiComp/wiki/Contributing-wrappers)
 
 
 
