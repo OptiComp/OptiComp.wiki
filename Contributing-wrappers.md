@@ -4,7 +4,7 @@ To contribute a wrapper to OptiComp, please follow these steps:
 
 ## Step 1: Create a Wrapper
 
-Refer to the [examples](link) and [documentation](link) for guidance on creating wrappers. You can also examine existing wrappers in the `wrapper_zoo` for inspiration.
+Refer to the examples under [getting started](https://github.com/OptiComp/OptiComp/wiki/Getting-started) and documentation for guidance on [creating wrappers](https://github.com/OptiComp/OptiComp/wiki/Custom-wrappers). You can also examine existing wrappers in the `wrapper_zoo` for inspiration.
 
 Make sure the name of the wrapper class starts with the name of the library you're using and ends with the optimization algorithm:
 - OptunaGridSearch
