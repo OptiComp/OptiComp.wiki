@@ -7,16 +7,10 @@
    * [empty](empty)
    * [empty](empty)
 
-***
-
  * [Contributing](https://github.com/OptiComp/OptiComp/wiki/Contributing)
    * [empty](empty)
 
-***
-
  * [BenchmarkSuite](https://github.com/OptiComp/OptiComp/wiki/BenchmarkSuite)
-
-***
 
  * [Wrappers](https://github.com/OptiComp/OptiComp/wiki/Wrappers)
    * [empty](empty)
