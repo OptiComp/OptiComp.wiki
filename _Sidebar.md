@@ -4,7 +4,7 @@
    * [Example custom objective](https://github.com/OptiComp/OptiComp/wiki/Example-benchmark-custom-objective)
    * [Example custom wrapper](https://github.com/OptiComp/OptiComp/wiki/Example-custom-wrapper)
  * [Contributing](https://github.com/OptiComp/OptiComp/wiki/Contributing)
-   * [empty](empty)
+   * [Contributing wrappers](https://github.com/OptiComp/OptiComp/wiki/Contributing-wrappers)
  * [BenchmarkSuite](https://github.com/OptiComp/OptiComp/wiki/BenchmarkSuite)
  * [Wrappers](https://github.com/OptiComp/OptiComp/wiki/Wrappers)
    * [empty](empty)
