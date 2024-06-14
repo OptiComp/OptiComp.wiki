@@ -6,7 +6,7 @@ Wrappers provide a standardized API for various optimizer libraries, allowing yo
 All wrappers are based on a common class called `WrapperInterface`. This interface ensures that any optimizer library can be easily wrapped and used with a consistent API.
 
 ## Subjects
-- [Common Wrappers](Common%20wrappers.md)
-- [Custom Wrappers](Custom%20wrappers.md)
-- [Wrapper Interface](Wrapper%20interface.md)
-- [Directly Using Wrappers](Directly%20use%20wrappers.md)
+- [Common Wrappers](https://github.com/OptiComp/OptiComp/wiki/Common-wrappers)
+- [Custom Wrappers](https://github.com/OptiComp/OptiComp/wiki/Custom-wrappers)
+- [Wrapper Interface](https://github.com/OptiComp/OptiComp/wiki/WrapperInterface)
+- [Directly Using Wrappers](https://github.com/OptiComp/OptiComp/wiki/Directly-use-wrappers)
