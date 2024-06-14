@@ -24,6 +24,6 @@ Ensure the name of your wrapper in this file matches the wrapper class name. Con
 
 ## Step 3: Follow the Contribution Guide
 
-Finally, follow the [contribution](link) guide to complete the contribution process. This includes creating a pull request with your changes.
+Finally, follow the [contribution](https://github.com/OptiComp/OptiComp/wiki/Contributing) guide to complete the contribution process. This includes creating a pull request with your changes.
 
 Thank you for contributing to OptiComp! Your wrapper will help expand the flexibility and capabilities of our tools.
