@@ -2,7 +2,7 @@
  * [Getting started](https://github.com/OptiComp/OptiComp/wiki/Getting-started)
    * [Example benchmark common](https://github.com/OptiComp/OptiComp/wiki/Example-benchmark-common)
    * [Example custom objective](https://github.com/OptiComp/OptiComp/wiki/Example-benchmark-custom-objective)
-   * [empty](empty)
+   * [Example custom wrapper](https://github.com/OptiComp/OptiComp/wiki/Example-custom-wrapper)
  * [Contributing](https://github.com/OptiComp/OptiComp/wiki/Contributing)
    * [empty](empty)
  * [BenchmarkSuite](https://github.com/OptiComp/OptiComp/wiki/BenchmarkSuite)
