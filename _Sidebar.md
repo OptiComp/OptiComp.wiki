@@ -10,6 +10,7 @@
    * [WrapperInterface](https://github.com/OptiComp/OptiComp/wiki/WrapperInterface)
    * [Directly use wrappers](https://github.com/OptiComp/OptiComp/wiki/Directly-use-wrappers)
  * [Results](https://github.com/OptiComp/OptiComp/wiki/Results)
+   * [WrapperResults](https://github.com/OptiComp/OptiComp/wiki/WrapperResults)
  * [Wrappers](https://github.com/OptiComp/OptiComp/wiki/Wrappers)
    * [Contributing wrappers](https://github.com/OptiComp/OptiComp/wiki/Contributing-wrappers)
 
