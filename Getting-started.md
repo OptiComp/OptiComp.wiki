@@ -14,10 +14,6 @@ pip install opticomp
 <br>
 
 ## Examples
-
-<br>
-
-## Next Steps
 Explore more detailed examples and advanced usage:
 
 - [Using common wrappers](https://github.com/OptiComp/OptiComp/wiki/Common-wrappers)
