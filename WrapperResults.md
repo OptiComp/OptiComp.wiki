@@ -9,8 +9,8 @@ The `WrapperResults` class contains the following attributes:
 
 ```python
 name: str
-params: dict[str, float]
-score: float
+best_params: dict[str, float]
+best_score: float
 history: list
 elapsed_time: float
 steps: int
