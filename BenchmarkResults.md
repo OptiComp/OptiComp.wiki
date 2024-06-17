@@ -67,3 +67,6 @@ wrapper_names: list[str] = None
 show: bool = False
 save_dir: str = None
 ```
+
+Example graph\
+![alt text](https://github.com/OptiComp/OptiComp/blob/main/docs/Img/example_summary.png)
