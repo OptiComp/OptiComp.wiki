@@ -11,6 +11,7 @@
    * [Directly use wrappers](https://github.com/OptiComp/OptiComp/wiki/Directly-use-wrappers)
  * [Results](https://github.com/OptiComp/OptiComp/wiki/Results)
    * [WrapperResults](https://github.com/OptiComp/OptiComp/wiki/WrapperResults)
+   * [BenchmarkResults](https://github.com/OptiComp/OptiComp/wiki/BenchmarkResults)
  * [Wrappers](https://github.com/OptiComp/OptiComp/wiki/Wrappers)
    * [Contributing wrappers](https://github.com/OptiComp/OptiComp/wiki/Contributing-wrappers)
 
