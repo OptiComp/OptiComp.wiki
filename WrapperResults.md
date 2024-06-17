@@ -40,5 +40,5 @@ show: bool = False
 save_dir: str = None
 ```
 
-Example graph/
+Example graph\
 ![alt text](https://github.com/OptiComp/OptiComp/blob/main/docs/Img/example_single.png)
