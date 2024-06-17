@@ -49,3 +49,21 @@ The `fetch_wrapper_result()` method returns an instance of WrapperResults.
 ```python
 WrapperResult
 ```
+
+<br>
+
+### `plot(self, wrapper_names, show, save_dir)`
+This method will plot one graph to visualize all the wrapper histories.
+
+#### Parameters
+You can configure this method using these parameters.
+All these parameters are optional.
+- wrapper_names: Provide the names of the wrappers you want to include in the graph. All wrappers will be included if you leave this empty.
+- show: This shows the graph.
+- save_dir: The graph will be saved to this location.
+
+```python
+wrapper_names: list[str] = None
+show: bool = False
+save_dir: str = None
+```
