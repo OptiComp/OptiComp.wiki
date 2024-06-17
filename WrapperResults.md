@@ -11,6 +11,7 @@ The `WrapperResults` class contains the following attributes:
 name: str
 params: dict[str, float]
 score: float
+history: list
 elapsed_time: float
 steps: int
 ```
@@ -22,3 +23,19 @@ The `WrapperResults` class contains the following methods:
 
 ### `summarize(self)`
 This method summarized the results of the wrapper/optimizer and prints them.
+
+<br>
+
+### `plot(self, show, save_dir)`
+This method will plot a graph to visualize the wrapper history.
+
+#### Parameters
+You can configure this method using these parameters.
+Both these parameters are optional.
+- show: This shows the graph.
+- save_dir: The graph will be saved to this location.
+
+```python
+show: bool = False
+save_dir: str = None
+```
