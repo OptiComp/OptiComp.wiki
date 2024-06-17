@@ -4,7 +4,7 @@ The wrappers and BenchmarkSuite deliver their results using classes. These class
 
 ## WrapperResults Class
 The WrapperResults class shows the outcome of a specific wrapper/optimizer. It also provides methods to explore these results further.\
-For more details, please check out the WrapperResults page.
+For more details, please check out the [WrapperResults](https://github.com/OptiComp/OptiComp/wiki/WrapperResults) page.
 
 <br>
 
