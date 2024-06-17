@@ -14,6 +14,14 @@ pip install opticomp
 <br>
 
 ## Examples
+
+- [Example benchmark common](https://github.com/OptiComp/OptiComp/wiki/Example-benchmark-common)
+- [Example benchmark custom objective](https://github.com/OptiComp/OptiComp/wiki/Example-benchmark-custom-objective)
+- [Example custom wrapper](https://github.com/OptiComp/OptiComp/wiki/Example-custom-wrapper)
+
+<br>
+
+## Next steps
 Explore more detailed examples and advanced usage:
 
 - [Using common wrappers](https://github.com/OptiComp/OptiComp/wiki/Common-wrappers)
