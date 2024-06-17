@@ -10,4 +10,4 @@ For more details, please check out the [WrapperResults](https://github.com/OptiC
 
 ## BenchmarkResults Class
 The BenchmarkResults class organizes multiple WrapperResults instances. Each instance represents the results from different wrappers/optimizers tested. It includes methods that make it simple to compare and analyze all the results together.\
-For more details, please check out the BenchmarkResults page.
+For more details, please check out the [BenchmarkResults](https://github.com/OptiComp/OptiComp/wiki/BenchmarkResults) page.
