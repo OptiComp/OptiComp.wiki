@@ -19,5 +19,3 @@ Explore more detailed examples and advanced usage:
 - [Using common wrappers](https://github.com/OptiComp/OptiComp/wiki/Common-wrappers)
 - [Using custom wrappers](https://github.com/OptiComp/OptiComp/wiki/Custom-wrappers)
 - [Directly using a wrapper](https://github.com/OptiComp/OptiComp/wiki/Directly-use-wrappers)
-
-These documents will give a more detailed explanation and help you get the best out of OptiComp.
