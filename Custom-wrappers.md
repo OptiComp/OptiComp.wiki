@@ -44,7 +44,7 @@ class CustomWrapper(WrapperInterface):
             
     def _wrap_step(self, objective, search_space):
         # Take ONE step with the optimizer.
-        return best_params, best_score
+        return params, score
 ```
 <br>
 
@@ -115,12 +115,14 @@ search_space: dict[str, tuple[float, float]]
 <br>
 
 ### `_wrap_step(self, objective, search_space)`
-The _wrap_step method performs a single optimization step. It is important that it takes only one step with the optimizer. This will allow us to catch extra information and implement early stopping. It returns the best parameters and the best score found so far.
+The _wrap_step method performs a single optimization step. It is important that it takes only one step with the optimizer. This will allow us to catch extra information and implement early stopping./
+Make sure your optimizer does not return the best score, but the score of that step. Otherwise we will lose information./
+This method should return the parameters and the score of that step.
 
 ```python
 def _wrap_step(self, objective, search_space):
     # Take ONE step with the optimizer
-    return best_params, best_score
+    return params, score
 ```
 
 - Attributes\
@@ -133,9 +135,9 @@ search_space: dict[str, tuple[float, float]]
 
 
 -  Return\
-Return the best_params and best_score. You can use the provided search_space for the best_params strings.
+Return the params and score. You can use the provided search_space for the params strings.
 
 ```python
-best_params: dict[str, float]
-best_score: float
+params: dict[str, float]
+score: float
 ```
