@@ -11,9 +11,11 @@ The `WrapperResults` class contains the following attributes:
 name: str
 best_params: dict[str, float]
 best_score: float
-history: list
+score_history: list[float]
 elapsed_time: float
 steps: int
+cpu_history: list[float]
+ram_history: list[float]
 ```
 
 <br>
