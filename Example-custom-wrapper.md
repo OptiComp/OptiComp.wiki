@@ -1,6 +1,6 @@
 
 This example demonstrates how to use the `BenchmarkSuite` to compare and optimize using multiple wrappers from the `wrapper_zoo`, including a custom wrapper. This example will create a wrapper for the optuna library.
-For more information on how to create custom wrappers, please see [Custom Wrappers](Common%20wrappers.md).
+For more information on how to create custom wrappers, please see [Custom Wrappers](https://github.com/OptiComp/OptiComp/wiki/Custom-wrappers).
 
 ```python
 import logging
