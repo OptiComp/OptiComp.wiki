@@ -9,9 +9,12 @@ The `WrapperResults` class contains the following attributes:
 
 ```python
 name: str
+objective: Callable[[dict[str, float]], float]
+search_space: dict[str, tuple[float, float]]
 best_params: dict[str, float]
 best_score: float
 score_history: list[float]
+params_history: list[dict[str, float]]
 elapsed_time: float
 steps: int
 cpu_history: list[float]
